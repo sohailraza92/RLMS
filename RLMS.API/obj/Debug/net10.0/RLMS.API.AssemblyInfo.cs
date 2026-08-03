@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RLMS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe4c842732c613a1decdae4f5399c1e4c231bc51")]
 [assembly: System.Reflection.AssemblyProductAttribute("RLMS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RLMS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
